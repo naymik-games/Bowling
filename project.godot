@@ -1,0 +1,43 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="Bowling"
+run/main_scene="uid://bdvww88c84i63"
+config/features=PackedStringArray("4.7", "Mobile")
+config/icon="uid://b7swgulmeuxeo"
+
+[autoload]
+
+ScoreSave="*uid://bjv8ei8p38gek"
+GameSettings="*uid://cqyn42rldouq4"
+
+[display]
+
+window/size/viewport_width=1080
+window/size/viewport_height=1920
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/handheld/orientation=1
+
+[global_group]
+
+pins=""
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="mobile"
+textures/vram_compression/import_etc2_astc=true

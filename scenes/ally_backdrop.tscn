@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://xnf0cljhl3qa"]
+
+[ext_resource type="Script" uid="uid://c33si1iv7uihe" path="res://scripts/ally_backdrop.gd" id="1_i4yhe"]
+
+[node name="ally_backdrop" type="Node3D" unique_id=583580938]
+script = ExtResource("1_i4yhe")

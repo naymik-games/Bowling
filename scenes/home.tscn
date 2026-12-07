@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://bdvww88c84i63"]
+
+[ext_resource type="Script" uid="uid://pbp1dyqhar2t" path="res://scripts/home_page.gd" id="1_krot7"]
+
+[node name="home" type="Control" unique_id=2115084784]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_krot7")
+title_font_size = 72
+section_title_font_size = 42
+list_item_font_size = 36
+allow_reset_scores = true
+main_group_spacing = 48
