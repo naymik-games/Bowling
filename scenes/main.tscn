@@ -619,374 +619,374 @@ shadow_enabled = true
 [node name="Lane" parent="." unique_id=1629471645 instance=ExtResource("2_sugp2")]
 approach_side_margin = 0.6
 
-[node name="LaneSurface" type="StaticBody3D" parent="Lane" unique_id=2029557865]
+[node name="LaneSurface" type="StaticBody3D" parent="Lane" unique_id=1632998324]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, -9.58)
 
-[node name="@MeshInstance3D@31299" type="MeshInstance3D" parent="Lane/LaneSurface" unique_id=1059681749]
+[node name="@MeshInstance3D@19897" type="MeshInstance3D" parent="Lane/LaneSurface" unique_id=287262632]
 mesh = SubResource("BoxMesh_trceg")
 
-[node name="@CollisionShape3D@31300" type="CollisionShape3D" parent="Lane/LaneSurface" unique_id=1305243221]
+[node name="@CollisionShape3D@19898" type="CollisionShape3D" parent="Lane/LaneSurface" unique_id=1131697942]
 shape = SubResource("BoxShape3D_a8y0u")
 
-[node name="ApproachSurface" type="StaticBody3D" parent="Lane" unique_id=1399953371]
+[node name="ApproachSurface" type="StaticBody3D" parent="Lane" unique_id=70236981]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.05, 2.285)
 
-[node name="@MeshInstance3D@31301" type="MeshInstance3D" parent="Lane/ApproachSurface" unique_id=848532143]
+[node name="@MeshInstance3D@19899" type="MeshInstance3D" parent="Lane/ApproachSurface" unique_id=1635317951]
 mesh = SubResource("BoxMesh_jbj1t")
 
-[node name="@CollisionShape3D@31302" type="CollisionShape3D" parent="Lane/ApproachSurface" unique_id=1528659113]
+[node name="@CollisionShape3D@19900" type="CollisionShape3D" parent="Lane/ApproachSurface" unique_id=1049914121]
 shape = SubResource("BoxShape3D_muem4")
 
-[node name="LeftGutter" type="StaticBody3D" parent="Lane" unique_id=474201067]
+[node name="LeftGutter" type="StaticBody3D" parent="Lane" unique_id=1655656071]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6475, -0.1, -9.58)
 
-[node name="@MeshInstance3D@31303" type="MeshInstance3D" parent="Lane/LeftGutter" unique_id=1242826719]
+[node name="@MeshInstance3D@19901" type="MeshInstance3D" parent="Lane/LeftGutter" unique_id=724211584]
 mesh = SubResource("BoxMesh_0ld40")
 
-[node name="@CollisionShape3D@31304" type="CollisionShape3D" parent="Lane/LeftGutter" unique_id=1234136945]
+[node name="@CollisionShape3D@19902" type="CollisionShape3D" parent="Lane/LeftGutter" unique_id=560242026]
 shape = SubResource("BoxShape3D_gqmmt")
 
-[node name="LeftWall" type="StaticBody3D" parent="Lane" unique_id=585535230]
+[node name="LeftWall" type="StaticBody3D" parent="Lane" unique_id=1663726927]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.79, 0.025, -9.58)
 
-[node name="@MeshInstance3D@31305" type="MeshInstance3D" parent="Lane/LeftWall" unique_id=489657546]
+[node name="@MeshInstance3D@19903" type="MeshInstance3D" parent="Lane/LeftWall" unique_id=1778731497]
 mesh = SubResource("BoxMesh_jscy8")
 
-[node name="@CollisionShape3D@31306" type="CollisionShape3D" parent="Lane/LeftWall" unique_id=455140551]
+[node name="@CollisionShape3D@19904" type="CollisionShape3D" parent="Lane/LeftWall" unique_id=2141437285]
 shape = SubResource("BoxShape3D_pm3ni")
 
-[node name="RightGutter" type="StaticBody3D" parent="Lane" unique_id=1231418644]
+[node name="RightGutter" type="StaticBody3D" parent="Lane" unique_id=1251285795]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6475, -0.1, -9.58)
 
-[node name="@MeshInstance3D@31307" type="MeshInstance3D" parent="Lane/RightGutter" unique_id=163218281]
+[node name="@MeshInstance3D@19905" type="MeshInstance3D" parent="Lane/RightGutter" unique_id=1610892348]
 mesh = SubResource("BoxMesh_y6deb")
 
-[node name="@CollisionShape3D@31308" type="CollisionShape3D" parent="Lane/RightGutter" unique_id=199595577]
+[node name="@CollisionShape3D@19906" type="CollisionShape3D" parent="Lane/RightGutter" unique_id=1785089945]
 shape = SubResource("BoxShape3D_og1vs")
 
-[node name="RightWall" type="StaticBody3D" parent="Lane" unique_id=1858027817]
+[node name="RightWall" type="StaticBody3D" parent="Lane" unique_id=462634327]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79, 0.025, -9.58)
 
-[node name="@MeshInstance3D@31309" type="MeshInstance3D" parent="Lane/RightWall" unique_id=527112596]
+[node name="@MeshInstance3D@19907" type="MeshInstance3D" parent="Lane/RightWall" unique_id=1207406991]
 mesh = SubResource("BoxMesh_2wyq8")
 
-[node name="@CollisionShape3D@31310" type="CollisionShape3D" parent="Lane/RightWall" unique_id=517297183]
+[node name="@CollisionShape3D@19908" type="CollisionShape3D" parent="Lane/RightWall" unique_id=1889008555]
 shape = SubResource("BoxShape3D_vxglm")
 
-[node name="FoulLine" type="StaticBody3D" parent="Lane" unique_id=80957026]
+[node name="FoulLine" type="StaticBody3D" parent="Lane" unique_id=274357417]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.001, 0)
 
-[node name="@MeshInstance3D@31311" type="MeshInstance3D" parent="Lane/FoulLine" unique_id=1357797623]
+[node name="@MeshInstance3D@19909" type="MeshInstance3D" parent="Lane/FoulLine" unique_id=2061217263]
 mesh = SubResource("BoxMesh_yq6so")
 
-[node name="LaneMarkings" type="Node3D" parent="Lane" unique_id=2061653709]
+[node name="LaneMarkings" type="Node3D" parent="Lane" unique_id=1000240404]
 
-[node name="Arrows" type="MultiMeshInstance3D" parent="Lane/LaneMarkings" unique_id=688126596]
+[node name="Arrows" type="MultiMeshInstance3D" parent="Lane/LaneMarkings" unique_id=1172736557]
 material_override = SubResource("StandardMaterial3D_fv21b")
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_qkpxi")
 
-[node name="Dots" type="MultiMeshInstance3D" parent="Lane/LaneMarkings" unique_id=1719659234]
+[node name="Dots" type="MultiMeshInstance3D" parent="Lane/LaneMarkings" unique_id=1993469098]
 material_override = SubResource("StandardMaterial3D_fv21b")
 cast_shadow = 0
 multimesh = SubResource("MultiMesh_dgi5k")
 
-[node name="PitFloor" type="StaticBody3D" parent="Lane" unique_id=1460992381]
+[node name="PitFloor" type="StaticBody3D" parent="Lane" unique_id=1974079132]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.28, -20.36)
 
-[node name="@MeshInstance3D@31312" type="MeshInstance3D" parent="Lane/PitFloor" unique_id=1697989506]
+[node name="@MeshInstance3D@19910" type="MeshInstance3D" parent="Lane/PitFloor" unique_id=1842512373]
 mesh = SubResource("BoxMesh_kmb1v")
 
-[node name="@CollisionShape3D@31313" type="CollisionShape3D" parent="Lane/PitFloor" unique_id=1812838185]
+[node name="@CollisionShape3D@19911" type="CollisionShape3D" parent="Lane/PitFloor" unique_id=1530647181]
 shape = SubResource("BoxShape3D_fuf3a")
 
-[node name="PitBackWall" type="StaticBody3D" parent="Lane" unique_id=1755463308]
+[node name="PitBackWall" type="StaticBody3D" parent="Lane" unique_id=1521301346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.555, -21.62)
 
-[node name="@MeshInstance3D@31314" type="MeshInstance3D" parent="Lane/PitBackWall" unique_id=1454213103]
+[node name="@MeshInstance3D@19912" type="MeshInstance3D" parent="Lane/PitBackWall" unique_id=62325241]
 mesh = SubResource("BoxMesh_c6pm6")
 
-[node name="@CollisionShape3D@31315" type="CollisionShape3D" parent="Lane/PitBackWall" unique_id=488460862]
+[node name="@CollisionShape3D@19913" type="CollisionShape3D" parent="Lane/PitBackWall" unique_id=597263214]
 shape = SubResource("BoxShape3D_5he1u")
 
-[node name="LeftPitWall" type="StaticBody3D" parent="Lane" unique_id=625058912]
+[node name="LeftPitWall" type="StaticBody3D" parent="Lane" unique_id=1943634228]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.79, 0.555, -20.42)
 
-[node name="@MeshInstance3D@31316" type="MeshInstance3D" parent="Lane/LeftPitWall" unique_id=353881924]
+[node name="@MeshInstance3D@19914" type="MeshInstance3D" parent="Lane/LeftPitWall" unique_id=939765604]
 mesh = SubResource("BoxMesh_5poiv")
 
-[node name="@CollisionShape3D@31317" type="CollisionShape3D" parent="Lane/LeftPitWall" unique_id=1777918966]
+[node name="@CollisionShape3D@19915" type="CollisionShape3D" parent="Lane/LeftPitWall" unique_id=593841034]
 shape = SubResource("BoxShape3D_2cjbq")
 
-[node name="RightPitWall" type="StaticBody3D" parent="Lane" unique_id=1501700019]
+[node name="RightPitWall" type="StaticBody3D" parent="Lane" unique_id=1967737089]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.79, 0.555, -20.42)
 
-[node name="@MeshInstance3D@31318" type="MeshInstance3D" parent="Lane/RightPitWall" unique_id=473862816]
+[node name="@MeshInstance3D@19916" type="MeshInstance3D" parent="Lane/RightPitWall" unique_id=1451785782]
 mesh = SubResource("BoxMesh_chjal")
 
-[node name="@CollisionShape3D@31319" type="CollisionShape3D" parent="Lane/RightPitWall" unique_id=2127790743]
+[node name="@CollisionShape3D@19917" type="CollisionShape3D" parent="Lane/RightPitWall" unique_id=811912805]
 shape = SubResource("BoxShape3D_cjqg0")
 
-[node name="PinSetterHousing" type="StaticBody3D" parent="Lane" unique_id=426085813]
+[node name="PinSetterHousing" type="StaticBody3D" parent="Lane" unique_id=1645927883]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.98, -19.435)
 
-[node name="@MeshInstance3D@31320" type="MeshInstance3D" parent="Lane/PinSetterHousing" unique_id=1249152578]
+[node name="@MeshInstance3D@19918" type="MeshInstance3D" parent="Lane/PinSetterHousing" unique_id=261468765]
 mesh = SubResource("BoxMesh_txyw0")
 
-[node name="@CollisionShape3D@31321" type="CollisionShape3D" parent="Lane/PinSetterHousing" unique_id=779375892]
+[node name="@CollisionShape3D@19919" type="CollisionShape3D" parent="Lane/PinSetterHousing" unique_id=643076098]
 shape = SubResource("BoxShape3D_vc5cj")
 
-[node name="PinSetterFrontLip" type="StaticBody3D" parent="Lane" unique_id=1360325874]
+[node name="PinSetterFrontLip" type="StaticBody3D" parent="Lane" unique_id=1181695345]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, -18.84)
 
-[node name="@MeshInstance3D@31322" type="MeshInstance3D" parent="Lane/PinSetterFrontLip" unique_id=1726344333]
+[node name="@MeshInstance3D@19920" type="MeshInstance3D" parent="Lane/PinSetterFrontLip" unique_id=2033918473]
 mesh = SubResource("BoxMesh_ty1g6")
 
-[node name="@CollisionShape3D@31323" type="CollisionShape3D" parent="Lane/PinSetterFrontLip" unique_id=1900536888]
+[node name="@CollisionShape3D@19921" type="CollisionShape3D" parent="Lane/PinSetterFrontLip" unique_id=1591798530]
 shape = SubResource("BoxShape3D_j2jfr")
 
-[node name="PinSetterSupportPost" type="StaticBody3D" parent="Lane" unique_id=397955046]
+[node name="PinSetterSupportPost" type="StaticBody3D" parent="Lane" unique_id=550886406]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.38, -19.97)
 
-[node name="@MeshInstance3D@31324" type="MeshInstance3D" parent="Lane/PinSetterSupportPost" unique_id=723688218]
+[node name="@MeshInstance3D@19922" type="MeshInstance3D" parent="Lane/PinSetterSupportPost" unique_id=250142908]
 mesh = SubResource("BoxMesh_bu4jf")
 
-[node name="@CollisionShape3D@31325" type="CollisionShape3D" parent="Lane/PinSetterSupportPost" unique_id=855236964]
+[node name="@CollisionShape3D@19923" type="CollisionShape3D" parent="Lane/PinSetterSupportPost" unique_id=805429480]
 shape = SubResource("BoxShape3D_o7ddy")
 
-[node name="VisualSideLanes" type="Node3D" parent="Lane" unique_id=1386960196]
+[node name="VisualSideLanes" type="Node3D" parent="Lane" unique_id=999850808]
 
-[node name="L1_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=215186210]
+[node name="L1_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1002569831]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.63, -0.05, -9.58)
 mesh = SubResource("BoxMesh_ids8r")
 
-[node name="L1_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2128348476]
+[node name="L1_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=179627402]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2775, -0.1, -9.58)
 mesh = SubResource("BoxMesh_1v6qk")
 
-[node name="L1_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1608334494]
+[node name="L1_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=581778316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.42, 0.025, -9.58)
 mesh = SubResource("BoxMesh_tm6hj")
 
-[node name="L1_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=863594665]
+[node name="L1_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=780797381]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9825, -0.1, -9.58)
 mesh = SubResource("BoxMesh_kf5aa")
 
-[node name="L1_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1433815476]
+[node name="L1_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1520891081]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.84, 0.025, -9.58)
 mesh = SubResource("BoxMesh_t5ykj")
 
-[node name="L1_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=308205311]
+[node name="L1_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=593451167]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.63, -0.28, -20.36)
 mesh = SubResource("BoxMesh_ro3en")
 
-[node name="L1_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1302232314]
+[node name="L1_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1246033202]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.63, 0.98, -19.435)
 mesh = SubResource("BoxMesh_xhfw6")
 
-[node name="L1_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=159149169]
+[node name="L1_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=700942143]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.63, 0.55, -18.84)
 mesh = SubResource("BoxMesh_152kg")
 
-[node name="R1_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=213237693]
+[node name="R1_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=530647555]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.63, -0.05, -9.58)
 mesh = SubResource("BoxMesh_r4e17")
 
-[node name="R1_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=597084915]
+[node name="R1_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1168143208]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.9825, -0.1, -9.58)
 mesh = SubResource("BoxMesh_y57op")
 
-[node name="R1_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2116473125]
+[node name="R1_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=176208392]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.84, 0.025, -9.58)
 mesh = SubResource("BoxMesh_mlv25")
 
-[node name="R1_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=178335351]
+[node name="R1_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=219903002]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2775, -0.1, -9.58)
 mesh = SubResource("BoxMesh_a82wo")
 
-[node name="R1_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=377761330]
+[node name="R1_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2129366671]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.42, 0.025, -9.58)
 mesh = SubResource("BoxMesh_gdvew")
 
-[node name="R1_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1693791508]
+[node name="R1_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=400478609]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.63, -0.28, -20.36)
 mesh = SubResource("BoxMesh_kjtvk")
 
-[node name="R1_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=127424899]
+[node name="R1_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=408407326]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.63, 0.98, -19.435)
 mesh = SubResource("BoxMesh_xrs0c")
 
-[node name="R1_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1518442314]
+[node name="R1_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1879593484]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.63, 0.55, -18.84)
 mesh = SubResource("BoxMesh_xljpf")
 
-[node name="L2_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=482487168]
+[node name="L2_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=30172067]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.26, -0.05, -9.58)
 mesh = SubResource("BoxMesh_j4bwh")
 
-[node name="L2_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1748310559]
+[node name="L2_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1847465161]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9075, -0.1, -9.58)
 mesh = SubResource("BoxMesh_ksmap")
 
-[node name="L2_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1923124615]
+[node name="L2_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1488871255]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.05, 0.025, -9.58)
 mesh = SubResource("BoxMesh_ygd8o")
 
-[node name="L2_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=598339396]
+[node name="L2_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1504512204]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.6125, -0.1, -9.58)
 mesh = SubResource("BoxMesh_2s0kr")
 
-[node name="L2_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1451170766]
+[node name="L2_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=445594618]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.47, 0.025, -9.58)
 mesh = SubResource("BoxMesh_xaipn")
 
-[node name="L2_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1491889312]
+[node name="L2_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1781959657]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.26, -0.28, -20.36)
 mesh = SubResource("BoxMesh_ndrjj")
 
-[node name="L2_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1211318275]
+[node name="L2_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1227250359]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.26, 0.98, -19.435)
 mesh = SubResource("BoxMesh_ih3m7")
 
-[node name="L2_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1875728665]
+[node name="L2_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1221356495]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.26, 0.55, -18.84)
 mesh = SubResource("BoxMesh_11yus")
 
-[node name="R2_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1998496048]
+[node name="R2_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2093636737]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.26, -0.05, -9.58)
 mesh = SubResource("BoxMesh_b6ruc")
 
-[node name="R2_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1765284431]
+[node name="R2_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1046728354]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6125, -0.1, -9.58)
 mesh = SubResource("BoxMesh_155or")
 
-[node name="R2_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=993446580]
+[node name="R2_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1862807530]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.47, 0.025, -9.58)
 mesh = SubResource("BoxMesh_vtx2l")
 
-[node name="R2_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=875183417]
+[node name="R2_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1304326363]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.9075, -0.1, -9.58)
 mesh = SubResource("BoxMesh_63lxy")
 
-[node name="R2_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1043355785]
+[node name="R2_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1563744775]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.05, 0.025, -9.58)
 mesh = SubResource("BoxMesh_fjhjs")
 
-[node name="R2_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=357608746]
+[node name="R2_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=346760387]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.26, -0.28, -20.36)
 mesh = SubResource("BoxMesh_bfu41")
 
-[node name="R2_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1800693722]
+[node name="R2_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1832968316]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.26, 0.98, -19.435)
 mesh = SubResource("BoxMesh_r4ag1")
 
-[node name="R2_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2010335989]
+[node name="R2_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1442716121]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.26, 0.55, -18.84)
 mesh = SubResource("BoxMesh_v0wtd")
 
-[node name="L3_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1048074070]
+[node name="L3_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1270524433]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.89, -0.05, -9.58)
 mesh = SubResource("BoxMesh_sgvw8")
 
-[node name="L3_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=327529569]
+[node name="L3_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1804149534]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.5375, -0.1, -9.58)
 mesh = SubResource("BoxMesh_6nfnn")
 
-[node name="L3_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1703793728]
+[node name="L3_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1134384511]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.68, 0.025, -9.58)
 mesh = SubResource("BoxMesh_4ue30")
 
-[node name="L3_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1708158571]
+[node name="L3_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1755206796]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.2425, -0.1, -9.58)
 mesh = SubResource("BoxMesh_k42av")
 
-[node name="L3_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=564960771]
+[node name="L3_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=448900668]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.1, 0.025, -9.58)
 mesh = SubResource("BoxMesh_gr8w0")
 
-[node name="L3_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=708096993]
+[node name="L3_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=991725730]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.89, -0.28, -20.36)
 mesh = SubResource("BoxMesh_673bd")
 
-[node name="L3_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=235667684]
+[node name="L3_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=315410900]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.89, 0.98, -19.435)
 mesh = SubResource("BoxMesh_akjxb")
 
-[node name="L3_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2068591401]
+[node name="L3_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1198411702]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.89, 0.55, -18.84)
 mesh = SubResource("BoxMesh_vrx01")
 
-[node name="R3_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=904872213]
+[node name="R3_LaneSurface" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1345811352]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.89, -0.05, -9.58)
 mesh = SubResource("BoxMesh_1uevf")
 
-[node name="R3_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=442179874]
+[node name="R3_LG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=2060773630]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.2425, -0.1, -9.58)
 mesh = SubResource("BoxMesh_tc087")
 
-[node name="R3_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=259359497]
+[node name="R3_LG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1183608253]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.1, 0.025, -9.58)
 mesh = SubResource("BoxMesh_73205")
 
-[node name="R3_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1552296241]
+[node name="R3_RG_Gutter" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=804926823]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.5375, -0.1, -9.58)
 mesh = SubResource("BoxMesh_0tljd")
 
-[node name="R3_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=969077505]
+[node name="R3_RG_Wall" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=819135563]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.68, 0.025, -9.58)
 mesh = SubResource("BoxMesh_mgpkq")
 
-[node name="R3_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1045184574]
+[node name="R3_PitFloor" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=222556375]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.89, -0.28, -20.36)
 mesh = SubResource("BoxMesh_xmrkg")
 
-[node name="R3_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=206692553]
+[node name="R3_PinSetterHousing" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1768136851]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.89, 0.98, -19.435)
 mesh = SubResource("BoxMesh_wvlrk")
 
-[node name="R3_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=1474167626]
+[node name="R3_PinSetterFrontLip" type="MeshInstance3D" parent="Lane/VisualSideLanes" unique_id=140804341]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.89, 0.55, -18.84)
 mesh = SubResource("BoxMesh_engxj")
 
-[node name="PinMarkers" type="Node3D" parent="Lane" unique_id=1170030796]
+[node name="PinMarkers" type="Node3D" parent="Lane" unique_id=305348936]
 
-[node name="Pin_01" type="Marker3D" parent="Lane/PinMarkers" unique_id=78956185]
+[node name="Pin_01" type="Marker3D" parent="Lane/PinMarkers" unique_id=430095036]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18.29)
 gizmo_extents = 0.15
 
-[node name="Pin_02" type="Marker3D" parent="Lane/PinMarkers" unique_id=2073407251]
+[node name="Pin_02" type="Marker3D" parent="Lane/PinMarkers" unique_id=380571857]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1524, 0, -18.553965)
 gizmo_extents = 0.15
 
-[node name="Pin_03" type="Marker3D" parent="Lane/PinMarkers" unique_id=825828285]
+[node name="Pin_03" type="Marker3D" parent="Lane/PinMarkers" unique_id=1673046062]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1524, 0, -18.553965)
 gizmo_extents = 0.15
 
-[node name="Pin_04" type="Marker3D" parent="Lane/PinMarkers" unique_id=1206917487]
+[node name="Pin_04" type="Marker3D" parent="Lane/PinMarkers" unique_id=730143892]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.3048, 0, -18.817928)
 gizmo_extents = 0.15
 
-[node name="Pin_05" type="Marker3D" parent="Lane/PinMarkers" unique_id=1928164582]
+[node name="Pin_05" type="Marker3D" parent="Lane/PinMarkers" unique_id=1873431160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -18.817928)
 gizmo_extents = 0.15
 
-[node name="Pin_06" type="Marker3D" parent="Lane/PinMarkers" unique_id=1431629446]
+[node name="Pin_06" type="Marker3D" parent="Lane/PinMarkers" unique_id=2119651643]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.3048, 0, -18.817928)
 gizmo_extents = 0.15
 
-[node name="Pin_07" type="Marker3D" parent="Lane/PinMarkers" unique_id=77188614]
+[node name="Pin_07" type="Marker3D" parent="Lane/PinMarkers" unique_id=382853553]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.4572, 0, -19.081894)
 gizmo_extents = 0.15
 
-[node name="Pin_08" type="Marker3D" parent="Lane/PinMarkers" unique_id=231586448]
+[node name="Pin_08" type="Marker3D" parent="Lane/PinMarkers" unique_id=119241680]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.1524, 0, -19.081894)
 gizmo_extents = 0.15
 
-[node name="Pin_09" type="Marker3D" parent="Lane/PinMarkers" unique_id=530668693]
+[node name="Pin_09" type="Marker3D" parent="Lane/PinMarkers" unique_id=1157978912]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1524, 0, -19.081894)
 gizmo_extents = 0.15
 
-[node name="Pin_10" type="Marker3D" parent="Lane/PinMarkers" unique_id=1174615785]
+[node name="Pin_10" type="Marker3D" parent="Lane/PinMarkers" unique_id=1144859396]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4572, 0, -19.081894)
 gizmo_extents = 0.15
 
@@ -1053,124 +1053,124 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.22, -21.75)
 backdrop_width = 16.0
 backdrop_height = 7.5
 
-[node name="BackdropWall" type="MeshInstance3D" parent="ally_backdrop" unique_id=563175404]
+[node name="BackdropWall" type="MeshInstance3D" parent="ally_backdrop" unique_id=1548867925]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.75, -0.125)
 mesh = SubResource("BoxMesh_roort")
 
-[node name="BackdropLedge" type="MeshInstance3D" parent="ally_backdrop" unique_id=2002706944]
+[node name="BackdropLedge" type="MeshInstance3D" parent="ally_backdrop" unique_id=1295026193]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.075, 0.05)
 mesh = SubResource("BoxMesh_07pt3")
 
-[node name="LedgeTrim" type="MeshInstance3D" parent="ally_backdrop" unique_id=489017764]
+[node name="LedgeTrim" type="MeshInstance3D" parent="ally_backdrop" unique_id=621812743]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.18, 0.08)
 mesh = SubResource("BoxMesh_83607")
 
-[node name="ScreenFrameTop" type="MeshInstance3D" parent="ally_backdrop" unique_id=1442833787]
+[node name="ScreenFrameTop" type="MeshInstance3D" parent="ally_backdrop" unique_id=1141402397]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.425, 0.09)
 mesh = SubResource("BoxMesh_vny5k")
 
-[node name="ScreenFrameLeft" type="MeshInstance3D" parent="ally_backdrop" unique_id=1035880563]
+[node name="ScreenFrameLeft" type="MeshInstance3D" parent="ally_backdrop" unique_id=2109275695]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.825, 3.825, 0.09)
 mesh = SubResource("BoxMesh_8lcmr")
 
-[node name="ScreenFrameRight" type="MeshInstance3D" parent="ally_backdrop" unique_id=1990270402]
+[node name="ScreenFrameRight" type="MeshInstance3D" parent="ally_backdrop" unique_id=257584983]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.825, 3.825, 0.09)
 mesh = SubResource("BoxMesh_ga3rw")
 
-[node name="BackdropScreenPanel" type="MeshInstance3D" parent="ally_backdrop" unique_id=63516221]
+[node name="BackdropScreenPanel" type="MeshInstance3D" parent="ally_backdrop" unique_id=1212271593]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.75, 0.06)
 mesh = SubResource("BoxMesh_eh25q")
 
-[node name="ScreenPins" type="Node3D" parent="ally_backdrop" unique_id=1217930249]
+[node name="ScreenPins" type="Node3D" parent="ally_backdrop" unique_id=789145986]
 
-[node name="ScreenPin_01" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=729228834]
+[node name="ScreenPin_01" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=2067381772]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 3.043344, 0.135)
 material_override = SubResource("StandardMaterial3D_joh2r")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_02" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1536653339]
+[node name="ScreenPin_02" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=2087412131]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.272, 3.514448, 0.135)
 material_override = SubResource("StandardMaterial3D_4ahvx")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_03" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=812501137]
+[node name="ScreenPin_03" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=801523541]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.272, 3.514448, 0.135)
 material_override = SubResource("StandardMaterial3D_2cr71")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_04" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1547909759]
+[node name="ScreenPin_04" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1869135218]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.544, 3.985552, 0.135)
 material_override = SubResource("StandardMaterial3D_1hbcg")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_05" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=848040193]
+[node name="ScreenPin_05" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=218996666]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 3.985552, 0.135)
 material_override = SubResource("StandardMaterial3D_m4o51")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_06" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1690111333]
+[node name="ScreenPin_06" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=2146253565]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.544, 3.985552, 0.135)
 material_override = SubResource("StandardMaterial3D_jp61a")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_07" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1404095067]
+[node name="ScreenPin_07" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1259992758]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.816, 4.456656, 0.135)
 material_override = SubResource("StandardMaterial3D_esrwe")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_08" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1028437399]
+[node name="ScreenPin_08" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=2122575457]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.272, 4.456656, 0.135)
 material_override = SubResource("StandardMaterial3D_4b36k")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_09" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1827003370]
+[node name="ScreenPin_09" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=1184564462]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.272, 4.456656, 0.135)
 material_override = SubResource("StandardMaterial3D_1v8b0")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="ScreenPin_10" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=540031409]
+[node name="ScreenPin_10" type="MeshInstance3D" parent="ally_backdrop/ScreenPins" unique_id=757026986]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0.816, 4.456656, 0.135)
 material_override = SubResource("StandardMaterial3D_683hg")
 cast_shadow = 0
 mesh = SubResource("CylinderMesh_yton5")
 
-[node name="Stripe0" type="MeshInstance3D" parent="ally_backdrop" unique_id=1441158900]
+[node name="Stripe0" type="MeshInstance3D" parent="ally_backdrop" unique_id=198562188]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.91, 0.02)
 mesh = SubResource("BoxMesh_hj4tt")
 
-[node name="Stripe1" type="MeshInstance3D" parent="ally_backdrop" unique_id=1909385638]
+[node name="Stripe1" type="MeshInstance3D" parent="ally_backdrop" unique_id=1755031483]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.19, 0.02)
 mesh = SubResource("BoxMesh_pfcs8")
 
-[node name="Stripe2" type="MeshInstance3D" parent="ally_backdrop" unique_id=110894124]
+[node name="Stripe2" type="MeshInstance3D" parent="ally_backdrop" unique_id=1954157274]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 6.47, 0.02)
 mesh = SubResource("BoxMesh_ruytr")
 
-[node name="Ceiling" type="MeshInstance3D" parent="ally_backdrop" unique_id=2017174041]
+[node name="Ceiling" type="MeshInstance3D" parent="ally_backdrop" unique_id=1295072106]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.56, 13)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_hcsi8")
 
-[node name="CeilingLight_-3" type="MeshInstance3D" parent="ally_backdrop" unique_id=1178777067]
+[node name="CeilingLight_-3" type="MeshInstance3D" parent="ally_backdrop" unique_id=354018032]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 7.485, 13)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_o7pr5")
 
-[node name="CeilingLight_0" type="MeshInstance3D" parent="ally_backdrop" unique_id=644678590]
+[node name="CeilingLight_0" type="MeshInstance3D" parent="ally_backdrop" unique_id=662657444]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 7.485, 13)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_hyj2l")
 
-[node name="CeilingLight_3" type="MeshInstance3D" parent="ally_backdrop" unique_id=1695405618]
+[node name="CeilingLight_3" type="MeshInstance3D" parent="ally_backdrop" unique_id=66992528]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 7.485, 13)
 cast_shadow = 0
 mesh = SubResource("BoxMesh_vuqay")
